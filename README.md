@@ -93,3 +93,17 @@ Each developer must configure their own environment variables.
 The application does not remain running after its PowerShell process closes.
 The books table currently contains no records, so book-listing responses may be empty.
 Existing Flyway migrations should be used to initialize the schema.
+API Documentation
+The Bookworm API provides REST endpoints for:
+
+User registration and authentication
+Book catalogue management
+Shopping cart operations
+Wishlist management
+Order processing
+Payment processing
+Book reviews
+Swagger Documentation
+After starting the Spring Boot application, access:
+
+http://localhost:8080/swagger-ui/index.html
